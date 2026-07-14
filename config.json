@@ -1,0 +1,23 @@
+{
+  "business_name": "Clínica Bienestar",
+  "greeting": "Hola, soy el asistente virtual de Clínica Bienestar. ¿En qué puedo ayudarte hoy?",
+  "faqs": [
+    {
+      "keywords": ["horario", "horarios", "abren", "hora"],
+      "answer": "Atendemos de lunes a viernes de 7am a 6pm, y sábados de 8am a 12md."
+    },
+    {
+      "keywords": ["precio", "precios", "costo", "cuesta", "vale"],
+      "answer": "La consulta general tiene un costo de 25.000 colones. ¿Quieres que te comparta precios de especialidades?"
+    },
+    {
+      "keywords": ["cita", "agendar", "reservar", "cupo"],
+      "answer": "Con gusto. ¿Para qué día te gustaría la cita y qué especialidad necesitas?"
+    },
+    {
+      "keywords": ["ubicacion", "ubicación", "direccion", "dirección", "donde", "dónde"],
+      "answer": "Estamos en San José, 200 metros norte del parque central. Te puedo compartir la ubicación en Google Maps."
+    }
+  ],
+  "fallback_answer": "Gracias por escribir. Puedo ayudarte con horarios, precios, citas y ubicación. ¿Qué necesitas?"
+}
